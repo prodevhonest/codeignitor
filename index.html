@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>United Wholesale Scotland - Premium Wholesale Food & Beverages</title>
+    <meta name="description" content="Scotland's premier wholesale food and beverage supplier. Access exclusive trade prices, premium products, and next-day delivery across Scotland.">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Banner -->
+    <div class="top-banner">
+        <div class="container">
+            <div class="banner-content">
+                <div class="banner-left">
+                    <i class="fas fa-truck"></i>
+                    <span>Introducing Boxed Express! Get your must-haves delivered in a flash — zero fees, zero hassle.</span>
+                    <a href="#" class="learn-more">Learn More</a>
+                </div>
+                <div class="banner-right">
+                    <div class="phone-number">
+                        <i class="fas fa-phone"></i>
+                        <span>0141 781 6608</span>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fas fa-rss"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo">
+                    <h1>
+                        <span class="brand-red">united</span>
+                        <small>wholesale (scotland)</small>
+                    </h1>
+                </div>
+
+                <!-- Search Bar -->
+                <div class="search-container">
+                    <form class="search-form" onsubmit="handleSearch(event)">
+                        <input type="text" id="searchInput" placeholder="Search Products" class="search-input">
+                        <button type="submit" class="search-btn">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Right Section -->
+                <div class="header-right">
+                    <!-- Wishlist -->
+                    <a href="#" class="header-icon">
+                        <i class="far fa-heart"></i>
+                    </a>
+
+                    <!-- Cart -->
+                    <div class="cart-section">
+                        <a href="cart.html" class="cart-link">
+                            <div class="cart-icon">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span class="cart-count">0</span>
+                            </div>
+                        </a>
+                        <span class="cart-total">£0.00</span>
+                    </div>
+
+                    <!-- Account Dropdown -->
+                    <div class="account-dropdown">
+                        <button class="account-btn" onclick="toggleAccountDropdown()">
+                            <i class="fas fa-user"></i>
+                            <span>Account</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="dropdown-menu" id="accountDropdown">
+                            <a href="login.html">Sign In</a>
+                            <a href="register.html">Register</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <div class="nav-links">
+                <a href="#" class="nav-link">Milk Drinks</a>
+                <a href="#" class="nav-link">Bakery</a>
+                <a href="#" class="nav-link">Chilled</a>
+                <a href="#" class="nav-link">Confectionery</a>
+                <a href="#" class="nav-link">Crisps</a>
+                <a href="#" class="nav-link">Dairy</a>
+                <a href="#" class="nav-link">Fruit & Veg</a>
+                <a href="#" class="nav-link">General Grocery</a>
+                <a href="#" class="nav-link">Medicines</a>
+                <a href="#" class="nav-link">Non-Food</a>
+                <a href="#" class="nav-link">Spirits</a>
+                <a href="#" class="nav-link">Pets</a>
+                <a href="#" class="nav-link">Seasonal</a>
+                <a href="#" class="nav-link">Soft Drinks</a>
+                <a href="#" class="nav-link">Stationery</a>
+                <a href="#" class="nav-link">Tobacco</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section class="hero-banner">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2 class="hero-title">
+                        NEW<br>
+                        PRICE<br>
+                        MARKED<br>
+                        RANGE
+                    </h2>
+                    <p class="hero-subtitle">AVAILABLE NOW</p>
+                    <p class="hero-disclaimer">ENJOY RESPONSIBLY</p>
+                </div>
+                
+                <div class="hero-product">
+                    <!-- Promotional badges -->
+                    <div class="promo-badge badge-left">
+                        <div class="badge-text">
+                            <strong>NO.1</strong><br>
+                            <span>IRISH</span><br>
+                            <span>WHISKEY</span><br>
+                            <small>BY BOTH VALUE</small><br>
+                            <small>AND VOLUME</small>
+                        </div>
+                    </div>
+                    
+                    <div class="promo-badge badge-right">
+                        <div class="badge-text">
+                            <span>JAMESON</span><br>
+                            <span>HOLDS</span><br>
+                            <strong>74.0%</strong><br>
+                            <small>VALUE SHARE</small><br>
+                            <small>OF THE IRISH</small><br>
+                            <small>WHISKY</small><br>
+                            <small>CATEGORY</small>
+                        </div>
+                    </div>
+                    
+                    <!-- Product bottles (using placeholder) -->
+                    <div class="product-showcase">
+                        <div class="bottle bottle-1">
+                            <div class="bottle-label">23</div>
+                            <div class="bottle-body"></div>
+                        </div>
+                        <div class="bottle bottle-2">
+                            <div class="bottle-label">18</div>
+                            <div class="bottle-body"></div>
+                        </div>
+                        <div class="bottle bottle-3">
+                            <div class="bottle-label">13</div>
+                            <div class="bottle-body"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Carousel indicators -->
+            <div class="carousel-indicators">
+                <button class="indicator active" onclick="goToSlide(0)"></button>
+                <button class="indicator" onclick="goToSlide(1)"></button>
+                <button class="indicator" onclick="goToSlide(2)"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="featured-categories">
+        <div class="container">
+            <h2 class="section-title">Featured Categories</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-image">
+                        <i class="fas fa-wine-glass-alt"></i>
+                    </div>
+                    <h3>Spirits & Whiskey</h3>
+                    <p>Premium spirits, whiskey, and alcoholic beverages</p>
+                    <button class="btn btn-primary">Shop Now</button>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-image">
+                        <i class="fas fa-bread-slice"></i>
+                    </div>
+                    <h3>Bakery & Bread</h3>
+                    <p>Fresh bread, pastries, and baked goods</p>
+                    <button class="btn btn-primary">Shop Now</button>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-image">
+                        <i class="fas fa-cheese"></i>
+                    </div>
+                    <h3>Dairy Products</h3>
+                    <p>Fresh milk, cheese, yogurt, and dairy essentials</p>
+                    <button class="btn btn-primary">Shop Now</button>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-image">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <h3>Soft Drinks</h3>
+                    <p>Refreshing sodas, juices, and beverages</p>
+                    <button class="btn btn-primary">Shop Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section class="best-sellers">
+        <div class="container">
+            <h2 class="section-title">Best Sellers</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-wine-bottle"></i>
+                    </div>
+                    <h4>Premium Orange Juice</h4>
+                    <p>Fresh squeezed, 1L bottle</p>
+                    <div class="product-footer">
+                        <span class="price">£3.49</span>
+                        <button class="btn btn-primary btn-sm" onclick="addToCart('1')">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-bread-slice"></i>
+                    </div>
+                    <h4>Artisan Sourdough</h4>
+                    <p>Fresh baked daily, 800g loaf</p>
+                    <div class="product-footer">
+                        <span class="price">£2.95</span>
+                        <button class="btn btn-primary btn-sm" onclick="addToCart('2')">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-cheese"></i>
+                    </div>
+                    <h4>Aged Cheddar</h4>
+                    <p>18-month aged, 200g block</p>
+                    <div class="product-footer">
+                        <span class="price">£5.99</span>
+                        <button class="btn btn-primary btn-sm" onclick="addToCart('3')">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-ice-cream"></i>
+                    </div>
+                    <h4>Greek Yogurt</h4>
+                    <p>Natural, thick & creamy, 500g</p>
+                    <div class="product-footer">
+                        <span class="price">£4.25</span>
+                        <button class="btn btn-primary btn-sm" onclick="addToCart('4')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotional Banner -->
+    <section class="promo-banner">
+        <div class="container">
+            <h2>Wholesale Pricing for Trade Customers</h2>
+            <p>Register for exclusive wholesale rates and bulk discounts</p>
+            <div class="promo-buttons">
+                <button class="btn btn-secondary">Register Now</button>
+                <button class="btn btn-outline">Learn More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <h3>
+                            <span class="brand-red">united</span>
+                            <small>wholesale (scotland)</small>
+                        </h3>
+                    </div>
+                    <p>Your trusted wholesale partner for quality food and beverage products across Scotland.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Products</a></li>
+                        <li><a href="#">Trade Account</a></li>
+                        <li><a href="#">Delivery Info</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Returns Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> 0141 781 6608</p>
+                        <p><i class="fas fa-envelope"></i> info@unitedwholesale.co.uk</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Glasgow, Scotland</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 United Wholesale Scotland. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Cookie Policy</a>
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

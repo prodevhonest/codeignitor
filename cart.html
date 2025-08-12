@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - United Wholesale Scotland</title>
+    <meta name="description" content="Review your cart and proceed to checkout. Wholesale prices for trade customers across Scotland.">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+    <!-- Top Banner -->
+    <div class="top-banner">
+        <div class="container">
+            <div class="banner-content">
+                <div class="banner-left">
+                    <i class="fas fa-truck"></i>
+                    <span>Introducing Boxed Express! Get your must-haves delivered in a flash — zero fees, zero hassle.</span>
+                    <a href="#" class="learn-more">Learn More</a>
+                </div>
+                <div class="banner-right">
+                    <div class="phone-number">
+                        <i class="fas fa-phone"></i>
+                        <span>0141 781 6608</span>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fas fa-rss"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo">
+                    <a href="index.html">
+                        <h1>
+                            <span class="brand-red">united</span>
+                            <small>wholesale (scotland)</small>
+                        </h1>
+                    </a>
+                </div>
+
+                <!-- Search Bar -->
+                <div class="search-container">
+                    <form class="search-form" onsubmit="handleSearch(event)">
+                        <input type="text" id="searchInput" placeholder="Search Products" class="search-input">
+                        <button type="submit" class="search-btn">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Right Section -->
+                <div class="header-right">
+                    <!-- Wishlist -->
+                    <a href="#" class="header-icon">
+                        <i class="far fa-heart"></i>
+                    </a>
+
+                    <!-- Cart -->
+                    <div class="cart-section">
+                        <a href="cart.html" class="cart-link">
+                            <div class="cart-icon">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span class="cart-count">0</span>
+                            </div>
+                        </a>
+                        <span class="cart-total">£0.00</span>
+                    </div>
+
+                    <!-- Account Dropdown -->
+                    <div class="account-dropdown">
+                        <button class="account-btn" onclick="toggleAccountDropdown()">
+                            <i class="fas fa-user"></i>
+                            <span>Account</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="dropdown-menu" id="accountDropdown">
+                            <a href="login.html">Sign In</a>
+                            <a href="register.html">Register</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="products.html" class="nav-link">All Products</a>
+                <a href="#" class="nav-link">Milk Drinks</a>
+                <a href="#" class="nav-link">Bakery</a>
+                <a href="#" class="nav-link">Chilled</a>
+                <a href="#" class="nav-link">Spirits</a>
+                <a href="#" class="nav-link">Soft Drinks</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="cart-page">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Shopping Cart</span>
+            </div>
+
+            <h1 class="page-title">Shopping Cart</h1>
+
+            <div class="cart-content" id="cartContent">
+                <!-- Cart items will be populated by JavaScript -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <h3>
+                            <span class="brand-red">united</span>
+                            <small>wholesale (scotland)</small>
+                        </h3>
+                    </div>
+                    <p>Your trusted wholesale partner for quality food and beverage products across Scotland.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="#">Trade Account</a></li>
+                        <li><a href="#">Delivery Info</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Returns Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> 0141 781 6608</p>
+                        <p><i class="fas fa-envelope"></i> info@unitedwholesale.co.uk</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Glasgow, Scotland</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 United Wholesale Scotland. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Cookie Policy</a>
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+    <script src="cart.js"></script>
+</body>
+</html>
